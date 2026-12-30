@@ -1,0 +1,4 @@
+report_id,report_month,orders,revenue,profit,avg_order_value,top_store,top_category,late_delivery_pct,generated_at
+1,2025-10,2434,73219889.50,13236636.50,30082.12,"Store 08 - Mumbai",Electronics,13.52,"2026-12-11 14:31:59"
+2,2025-11,2429,73206473.00,13424238.00,30138.52,"Store 12 - Delhi",Electronics,14.52,"2026-12-11 14:32:00"
+3,2025-12,2088,68809244.00,15427467.00,32954.62,"Store 01 - Hyderabad",Electronics,13.18,"2026-12-11 14:32:01"

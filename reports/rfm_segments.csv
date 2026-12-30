@@ -1,0 +1,6 @@
+rfm_segment,customers,revenue_m,avg_recency_days
+Champions,1060,604.27,20
+"Loyal (slipping)",986,548.87,105
+"Recent / Promising",1336,231.52,21
+"Needs attention",744,136.23,75
+"At risk",666,119.07,175

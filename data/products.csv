@@ -1,0 +1,305 @@
+product_id,product_name,category_id,unit_price,cost_price,supplier
+1,Lite Earbuds 1,1,19710,14591,Zenith Imports
+2,Lite Speaker 1,1,53140,39603,Metro Suppliers
+3,Ultra Smartwatch 1,1,25700,19882,Zenith Imports
+4,Prime Power Bank 1,1,45260,34958,BlueLine Supply
+5,Pro Webcam 1,1,37160,30258,Apex Traders
+6,Prime Keyboard 1,1,1480,1103,Sunrise Wholesale
+7,Smart Monitor 1,1,13240,10617,Nova Distributors
+8,Eco Tablet 1,1,59980,46713,Apex Traders
+9,Smart Router 1,1,6110,4745,Nova Distributors
+10,Prime Headphones 1,1,9140,7013,Zenith Imports
+11,Essential Earbuds 2,1,19090,14306,Nova Distributors
+12,Smart Speaker 2,1,28090,22922,Metro Suppliers
+13,Ultra Smartwatch 2,1,30310,24665,Metro Suppliers
+14,Essential Power Bank 2,1,52620,41515,Metro Suppliers
+15,Classic Webcam 2,1,50790,39330,Sunrise Wholesale
+16,Ultra Keyboard 2,1,31460,25853,BlueLine Supply
+17,Max Monitor 2,1,49230,36395,Metro Suppliers
+18,Lite Tablet 2,1,43260,34012,BlueLine Supply
+19,Prime Router 2,1,53150,39822,Apex Traders
+20,Prime Headphones 2,1,40720,30993,Metro Suppliers
+21,Classic Earbuds 3,1,33940,25966,Nova Distributors
+22,Ultra Speaker 3,1,48150,37549,Sunrise Wholesale
+23,Eco Smartwatch 3,1,26440,21102,Nova Distributors
+24,Pro Power Bank 3,1,2760,2115,Metro Suppliers
+25,Prime Webcam 3,1,48370,35911,Nova Distributors
+26,Plus Keyboard 3,1,16200,12657,Metro Suppliers
+27,Prime Monitor 3,1,48630,37684,Apex Traders
+28,Classic Tablet 3,1,19550,14532,Apex Traders
+29,Prime Router 3,1,41610,31412,Metro Suppliers
+30,Classic Headphones 3,1,27610,20405,Sunrise Wholesale
+31,Prime Earbuds 4,1,56460,43301,Sunrise Wholesale
+32,Smart Speaker 4,1,6520,4944,Sunrise Wholesale
+33,Max Smartwatch 4,1,27400,22544,Apex Traders
+34,Prime Power Bank 4,1,35170,26095,Apex Traders
+35,Essential Webcam 4,1,47790,38337,Metro Suppliers
+36,Pro Keyboard 4,1,45310,33522,Zenith Imports
+37,Smart Monitor 4,1,9960,7932,Metro Suppliers
+38,Essential Tablet 4,1,46360,34325,Sunrise Wholesale
+39,Max T-Shirt 1,2,2860,1445,BlueLine Supply
+40,Essential Jeans 1,2,4420,2206,Apex Traders
+41,Eco Sneakers 1,2,3440,1421,Metro Suppliers
+42,Classic Hoodie 1,2,2690,1404,BlueLine Supply
+43,Ultra Jacket 1,2,4090,2146,Apex Traders
+44,Eco Kurta 1,2,4470,2636,Nova Distributors
+45,Smart Wallet 1,2,4690,1928,Apex Traders
+46,Ultra Backpack 1,2,2540,1177,Sunrise Wholesale
+47,Smart Sunglasses 1,2,4590,2297,Sunrise Wholesale
+48,Essential Watch 1,2,3210,1816,Metro Suppliers
+49,Ultra T-Shirt 2,2,1270,604,Sunrise Wholesale
+50,Essential Jeans 2,2,1400,641,Metro Suppliers
+51,Eco Sneakers 2,2,460,216,BlueLine Supply
+52,Pro Hoodie 2,2,3350,1386,Apex Traders
+53,Prime Jacket 2,2,4380,2067,Sunrise Wholesale
+54,Pro Kurta 2,2,910,450,Metro Suppliers
+55,Max Wallet 2,2,1050,453,Sunrise Wholesale
+56,Classic Backpack 2,2,2300,1190,Apex Traders
+57,Eco Sunglasses 2,2,1730,919,Nova Distributors
+58,Prime Watch 2,2,2640,1172,Sunrise Wholesale
+59,Classic T-Shirt 3,2,2500,1337,Sunrise Wholesale
+60,Prime Jeans 3,2,860,379,Nova Distributors
+61,Lite Sneakers 3,2,4280,2370,Apex Traders
+62,Prime Hoodie 3,2,3330,1726,Zenith Imports
+63,Max Jacket 3,2,4820,2553,BlueLine Supply
+64,Smart Kurta 3,2,2940,1427,Metro Suppliers
+65,Plus Wallet 3,2,810,370,Metro Suppliers
+66,Essential Backpack 3,2,3730,1813,Metro Suppliers
+67,Classic Sunglasses 3,2,3450,1978,Nova Distributors
+68,Lite Watch 3,2,4790,2710,Zenith Imports
+69,Pro T-Shirt 4,2,3870,1763,BlueLine Supply
+70,Lite Jeans 4,2,2680,1460,Apex Traders
+71,Classic Sneakers 4,2,4680,2657,Nova Distributors
+72,Lite Hoodie 4,2,360,154,Nova Distributors
+73,Eco Jacket 4,2,4840,2849,BlueLine Supply
+74,Pro Kurta 4,2,1760,1023,Metro Suppliers
+75,Essential Wallet 4,2,4940,2117,Nova Distributors
+76,Prime Backpack 4,2,3150,1478,Metro Suppliers
+77,Pro Air Fryer 1,3,13900,9393,BlueLine Supply
+78,Essential Mixer 1,3,7150,4168,Apex Traders
+79,Smart Cookware Set 1,3,12970,8101,Nova Distributors
+80,Eco Kettle 1,3,4660,2822,Apex Traders
+81,Eco Lamp 1,3,13220,8998,Nova Distributors
+82,Classic Bedsheet 1,3,11020,6748,Apex Traders
+83,Classic Purifier 1,3,11610,7841,Apex Traders
+84,Ultra Vacuum 1,3,14370,9949,Apex Traders
+85,Lite Cooker 1,3,2770,1947,Apex Traders
+86,Max Organizer 1,3,8030,5111,Zenith Imports
+87,Classic Air Fryer 2,3,820,524,Nova Distributors
+88,Eco Mixer 2,3,6010,4126,Sunrise Wholesale
+89,Plus Cookware Set 2,3,11710,8130,Apex Traders
+90,Ultra Kettle 2,3,10380,6897,Nova Distributors
+91,Max Lamp 2,3,3730,2677,Metro Suppliers
+92,Prime Bedsheet 2,3,6500,3808,BlueLine Supply
+93,Essential Purifier 2,3,1700,1181,Apex Traders
+94,Ultra Vacuum 2,3,12370,8316,Metro Suppliers
+95,Smart Cooker 2,3,1220,735,Zenith Imports
+96,Plus Organizer 2,3,7270,4247,Zenith Imports
+97,Ultra Air Fryer 3,3,12990,7667,Sunrise Wholesale
+98,Smart Mixer 3,3,14280,9817,Nova Distributors
+99,Smart Cookware Set 3,3,12970,8658,Sunrise Wholesale
+100,Prime Kettle 3,3,8410,5497,Zenith Imports
+101,Essential Lamp 3,3,4960,3461,Sunrise Wholesale
+102,Max Bedsheet 3,3,7480,5380,Nova Distributors
+103,Ultra Purifier 3,3,10650,6482,Zenith Imports
+104,Max Vacuum 3,3,1630,1089,Zenith Imports
+105,Classic Cooker 3,3,2410,1486,Apex Traders
+106,Ultra Organizer 3,3,3570,2146,Metro Suppliers
+107,Classic Air Fryer 4,3,8760,5135,Sunrise Wholesale
+108,Ultra Mixer 4,3,14460,9365,Zenith Imports
+109,Max Cookware Set 4,3,14490,10220,BlueLine Supply
+110,Eco Kettle 4,3,5270,3602,Apex Traders
+111,Essential Lamp 4,3,10070,6983,Nova Distributors
+112,Classic Bedsheet 4,3,8300,5561,Sunrise Wholesale
+113,Plus Purifier 4,3,14650,9256,Metro Suppliers
+114,Prime Vacuum 4,3,14110,9457,Metro Suppliers
+115,Max Face Wash 1,4,2210,1223,Nova Distributors
+116,Ultra Serum 1,4,560,310,Apex Traders
+117,Ultra Sunscreen 1,4,2050,830,Apex Traders
+118,Smart Shampoo 1,4,330,163,Metro Suppliers
+119,Max Moisturizer 1,4,1860,940,Apex Traders
+120,Smart Trimmer 1,4,1530,563,Zenith Imports
+121,Lite Perfume 1,4,1240,526,Zenith Imports
+122,Lite Hair Dryer 1,4,1140,410,Apex Traders
+123,Ultra Lipstick 1,4,1630,616,Zenith Imports
+124,Prime Body Lotion 1,4,2760,1336,Apex Traders
+125,Lite Face Wash 2,4,2450,953,Nova Distributors
+126,Plus Serum 2,4,630,293,Metro Suppliers
+127,Smart Sunscreen 2,4,1070,388,Zenith Imports
+128,Prime Shampoo 2,4,1300,677,Sunrise Wholesale
+129,Plus Moisturizer 2,4,2620,937,Nova Distributors
+130,Eco Trimmer 2,4,2520,1084,BlueLine Supply
+131,Max Perfume 2,4,1410,614,Zenith Imports
+132,Max Hair Dryer 2,4,1380,673,Apex Traders
+133,Smart Lipstick 2,4,910,336,Nova Distributors
+134,Max Body Lotion 2,4,1700,852,Nova Distributors
+135,Max Face Wash 3,4,1750,933,Nova Distributors
+136,Essential Serum 3,4,1450,684,Apex Traders
+137,Ultra Sunscreen 3,4,2190,902,Nova Distributors
+138,Lite Shampoo 3,4,2080,742,Zenith Imports
+139,Ultra Moisturizer 3,4,1620,756,Zenith Imports
+140,Smart Trimmer 3,4,320,151,BlueLine Supply
+141,Pro Perfume 3,4,910,369,BlueLine Supply
+142,Smart Hair Dryer 3,4,1800,766,Sunrise Wholesale
+143,Prime Lipstick 3,4,1110,612,BlueLine Supply
+144,Lite Body Lotion 3,4,2030,716,Nova Distributors
+145,Pro Face Wash 4,4,2370,915,Metro Suppliers
+146,Classic Serum 4,4,1920,919,Metro Suppliers
+147,Plus Sunscreen 4,4,1690,942,Apex Traders
+148,Max Shampoo 4,4,1090,558,Sunrise Wholesale
+149,Plus Moisturizer 4,4,1880,982,Nova Distributors
+150,Lite Trimmer 4,4,1770,714,Zenith Imports
+151,Essential Perfume 4,4,1740,933,Nova Distributors
+152,Eco Hair Dryer 4,4,280,123,Metro Suppliers
+153,Plus Yoga Mat 1,5,9890,5284,Zenith Imports
+154,Smart Dumbbell Set 1,5,3630,2284,Sunrise Wholesale
+155,Classic Cycle 1,5,5040,3163,Nova Distributors
+156,Pro Skipping Rope 1,5,6540,4308,Sunrise Wholesale
+157,Smart Gym Bag 1,5,2760,1543,BlueLine Supply
+158,Smart Protein Shaker 1,5,2950,1608,Sunrise Wholesale
+159,Classic Running Shoes 1,5,2420,1625,Sunrise Wholesale
+160,Lite Cricket Bat 1,5,7340,4233,Metro Suppliers
+161,Ultra Football 1,5,7730,4887,Sunrise Wholesale
+162,Essential Resistance Bands 1,5,1180,706,Metro Suppliers
+163,Essential Yoga Mat 2,5,3450,2170,Nova Distributors
+164,Smart Dumbbell Set 2,5,2060,1075,BlueLine Supply
+165,Classic Cycle 2,5,9650,5079,Metro Suppliers
+166,Ultra Skipping Rope 2,5,8720,5050,Metro Suppliers
+167,Plus Gym Bag 2,5,580,372,Sunrise Wholesale
+168,Ultra Protein Shaker 2,5,8600,5674,BlueLine Supply
+169,Classic Running Shoes 2,5,7820,4421,BlueLine Supply
+170,Ultra Cricket Bat 2,5,6880,3735,Nova Distributors
+171,Eco Football 2,5,5470,3084,BlueLine Supply
+172,Max Resistance Bands 2,5,6180,3505,BlueLine Supply
+173,Max Yoga Mat 3,5,1570,863,Zenith Imports
+174,Essential Dumbbell Set 3,5,890,510,Apex Traders
+175,Classic Cycle 3,5,7960,4214,BlueLine Supply
+176,Max Skipping Rope 3,5,2890,1715,Nova Distributors
+177,Max Gym Bag 3,5,4730,3075,Apex Traders
+178,Max Protein Shaker 3,5,6890,4229,Metro Suppliers
+179,Prime Running Shoes 3,5,9150,4820,Nova Distributors
+180,Plus Cricket Bat 3,5,5290,2846,Apex Traders
+181,Prime Football 3,5,6900,4243,Nova Distributors
+182,Max Resistance Bands 3,5,7230,4870,Apex Traders
+183,Pro Yoga Mat 4,5,1220,715,Zenith Imports
+184,Classic Dumbbell Set 4,5,3490,2358,Metro Suppliers
+185,Plus Cycle 4,5,8730,5811,Zenith Imports
+186,Eco Skipping Rope 4,5,2230,1216,BlueLine Supply
+187,Plus Gym Bag 4,5,6720,4038,Nova Distributors
+188,Max Protein Shaker 4,5,5500,2974,Zenith Imports
+189,Eco Running Shoes 4,5,4760,2960,BlueLine Supply
+190,Classic Cricket Bat 4,5,6400,3901,Metro Suppliers
+191,Essential Notebook 1,6,770,327,BlueLine Supply
+192,Plus Pen Set 1,6,260,152,Zenith Imports
+193,Essential Planner 1,6,1060,612,BlueLine Supply
+194,Eco Textbook 1,6,360,148,Sunrise Wholesale
+195,Pro Sketch Kit 1,6,860,491,Zenith Imports
+196,Classic Desk Organizer 1,6,500,263,Apex Traders
+197,Prime Calculator 1,6,830,351,Nova Distributors
+198,Prime Novel 1,6,1480,856,BlueLine Supply
+199,Ultra Handbook 1,6,410,217,Sunrise Wholesale
+200,Essential Marker Set 1,6,990,584,Zenith Imports
+201,Ultra Notebook 2,6,560,307,Zenith Imports
+202,Lite Pen Set 2,6,740,393,Metro Suppliers
+203,Ultra Planner 2,6,1420,621,Nova Distributors
+204,Pro Textbook 2,6,210,124,Metro Suppliers
+205,Prime Sketch Kit 2,6,890,465,Zenith Imports
+206,Essential Desk Organizer 2,6,1440,687,Metro Suppliers
+207,Pro Calculator 2,6,310,166,Apex Traders
+208,Lite Novel 2,6,650,368,Nova Distributors
+209,Pro Handbook 2,6,1460,657,Apex Traders
+210,Essential Marker Set 2,6,830,376,Nova Distributors
+211,Max Notebook 3,6,530,268,Nova Distributors
+212,Prime Pen Set 3,6,1070,556,Metro Suppliers
+213,Smart Planner 3,6,690,347,Metro Suppliers
+214,Max Textbook 3,6,710,317,Metro Suppliers
+215,Prime Sketch Kit 3,6,930,468,Apex Traders
+216,Prime Desk Organizer 3,6,1420,743,Apex Traders
+217,Ultra Calculator 3,6,750,429,BlueLine Supply
+218,Ultra Novel 3,6,540,241,Zenith Imports
+219,Essential Handbook 3,6,140,67,Metro Suppliers
+220,Max Marker Set 3,6,1430,823,Nova Distributors
+221,Plus Notebook 4,6,920,450,Sunrise Wholesale
+222,Eco Pen Set 4,6,1230,541,Sunrise Wholesale
+223,Eco Planner 4,6,1470,810,Apex Traders
+224,Classic Textbook 4,6,1150,651,Nova Distributors
+225,Smart Sketch Kit 4,6,220,125,Apex Traders
+226,Plus Desk Organizer 4,6,1090,516,Zenith Imports
+227,Ultra Calculator 4,6,260,133,Zenith Imports
+228,Pro Novel 4,6,600,254,Zenith Imports
+229,Prime Coffee Beans 1,7,1700,1187,Apex Traders
+230,Plus Dry Fruits 1,7,1330,856,Apex Traders
+231,Classic Olive Oil 1,7,270,184,Nova Distributors
+232,Plus Tea Box 1,7,110,75,Apex Traders
+233,Prime Honey 1,7,1860,1398,Zenith Imports
+234,Ultra Protein Bars 1,7,420,287,Metro Suppliers
+235,Ultra Muesli 1,7,550,364,Metro Suppliers
+236,Smart Spice Kit 1,7,530,378,Apex Traders
+237,Plus Snack Pack 1,7,160,114,Metro Suppliers
+238,Lite Chocolate Box 1,7,940,644,BlueLine Supply
+239,Plus Coffee Beans 2,7,410,302,Nova Distributors
+240,Eco Dry Fruits 2,7,630,430,BlueLine Supply
+241,Prime Olive Oil 2,7,270,194,Zenith Imports
+242,Max Tea Box 2,7,1960,1356,Metro Suppliers
+243,Plus Honey 2,7,1660,1167,Zenith Imports
+244,Max Protein Bars 2,7,1400,1010,Sunrise Wholesale
+245,Ultra Muesli 2,7,320,243,Sunrise Wholesale
+246,Lite Spice Kit 2,7,1930,1351,Sunrise Wholesale
+247,Essential Snack Pack 2,7,740,479,Apex Traders
+248,Essential Chocolate Box 2,7,140,102,Apex Traders
+249,Eco Coffee Beans 3,7,1770,1145,Metro Suppliers
+250,Essential Dry Fruits 3,7,1390,962,Nova Distributors
+251,Ultra Olive Oil 3,7,120,91,Zenith Imports
+252,Max Tea Box 3,7,1460,1006,BlueLine Supply
+253,Prime Honey 3,7,1520,1126,Metro Suppliers
+254,Prime Protein Bars 3,7,310,231,Metro Suppliers
+255,Ultra Muesli 3,7,690,491,Nova Distributors
+256,Pro Spice Kit 3,7,940,681,BlueLine Supply
+257,Eco Snack Pack 3,7,1300,987,Metro Suppliers
+258,Lite Chocolate Box 3,7,280,185,Sunrise Wholesale
+259,Lite Coffee Beans 4,7,1710,1104,Sunrise Wholesale
+260,Prime Dry Fruits 4,7,1480,977,Nova Distributors
+261,Prime Olive Oil 4,7,1500,1066,Nova Distributors
+262,Smart Tea Box 4,7,1650,1234,Metro Suppliers
+263,Pro Honey 4,7,490,314,Nova Distributors
+264,Eco Protein Bars 4,7,530,359,Nova Distributors
+265,Max Muesli 4,7,1620,1187,BlueLine Supply
+266,Essential Spice Kit 4,7,740,515,BlueLine Supply
+267,Essential Board Game 1,8,2830,1347,Metro Suppliers
+268,Eco Puzzle 1,8,3530,2038,Sunrise Wholesale
+269,Plus RC Car 1,8,1040,609,Zenith Imports
+270,Essential Building Blocks 1,8,4160,2438,Sunrise Wholesale
+271,Essential Doll House 1,8,800,370,Zenith Imports
+272,Prime Art Set 1,8,3470,1839,Zenith Imports
+273,Pro Soft Toy 1,8,4040,2212,Metro Suppliers
+274,Classic Card Game 1,8,4210,2523,Zenith Imports
+275,Ultra Science Kit 1,8,4430,2080,Metro Suppliers
+276,Classic Action Figure 1,8,4040,1981,Metro Suppliers
+277,Ultra Board Game 2,8,1880,868,Sunrise Wholesale
+278,Ultra Puzzle 2,8,1260,711,Sunrise Wholesale
+279,Eco RC Car 2,8,3190,1519,BlueLine Supply
+280,Ultra Building Blocks 2,8,3010,1733,Zenith Imports
+281,Pro Doll House 2,8,710,427,Sunrise Wholesale
+282,Essential Art Set 2,8,2090,962,BlueLine Supply
+283,Eco Soft Toy 2,8,2660,1523,Metro Suppliers
+284,Lite Card Game 2,8,4910,3039,Sunrise Wholesale
+285,Lite Science Kit 2,8,2390,1380,Metro Suppliers
+286,Lite Action Figure 2,8,2200,1281,Apex Traders
+287,Lite Board Game 3,8,4470,2248,Zenith Imports
+288,Max Puzzle 3,8,2410,1363,Zenith Imports
+289,Lite RC Car 3,8,4170,2526,Metro Suppliers
+290,Prime Building Blocks 3,8,1840,1118,Apex Traders
+291,Smart Doll House 3,8,1340,751,Apex Traders
+292,Ultra Art Set 3,8,4020,2266,BlueLine Supply
+293,Lite Soft Toy 3,8,300,167,Apex Traders
+294,Prime Card Game 3,8,2590,1448,Nova Distributors
+295,Lite Science Kit 3,8,4990,2827,Sunrise Wholesale
+296,Lite Action Figure 3,8,1430,775,BlueLine Supply
+297,Eco Board Game 4,8,720,338,Apex Traders
+298,Max Puzzle 4,8,3090,1538,Nova Distributors
+299,Eco RC Car 4,8,3970,2044,Nova Distributors
+300,Lite Building Blocks 4,8,2170,1141,Metro Suppliers
+301,Essential Doll House 4,8,1470,828,Metro Suppliers
+302,Essential Art Set 4,8,1690,856,Metro Suppliers
+303,Ultra Soft Toy 4,8,1070,604,Apex Traders
+304,Ultra Card Game 4,8,3130,1706,Nova Distributors

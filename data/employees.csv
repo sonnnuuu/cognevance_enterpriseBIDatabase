@@ -1,0 +1,181 @@
+employee_id,employee_name,store_id,role,hire_date,monthly_salary
+1,Tanvi Yadav,1,Store Manager,2019-06-18,71000
+2,Latha Menon,1,Assistant Manager,2020-10-29,53000
+3,Gurpreet Das,1,Sales Associate,2021-12-23,22000
+4,Sai Pillai,1,Sales Associate,2021-10-07,18000
+5,Kavya Pillai,1,Sales Associate,2022-10-14,29000
+6,Rahul Yadav,1,Sales Associate,2020-05-17,28000
+7,Vikram Verma,1,Cashier,2023-10-04,23000
+8,Ramesh Verma,1,Cashier,2020-03-12,21000
+9,Isha Banerjee,1,Inventory Clerk,2024-01-30,26000
+10,Rahul Kapoor,2,Store Manager,2020-02-12,76000
+11,Aarav Banerjee,2,Assistant Manager,2022-12-30,54000
+12,Manoj Kumar,2,Sales Associate,2024-05-19,18000
+13,Suresh Naidu,2,Sales Associate,2024-03-23,18000
+14,Ramesh Sharma,2,Sales Associate,2022-04-19,26000
+15,Simran Reddy,2,Sales Associate,2020-04-20,30000
+16,Vikram Naidu,2,Cashier,2021-12-07,22000
+17,Anjali Mishra,2,Cashier,2021-11-20,16000
+18,Meera Singh,2,Inventory Clerk,2019-08-25,18000
+19,Neha Gupta,3,Store Manager,2018-04-12,87000
+20,Suresh Pillai,3,Assistant Manager,2025-01-19,56000
+21,Arjun Gill,3,Sales Associate,2025-01-06,26000
+22,Swati Reddy,3,Sales Associate,2022-03-30,20000
+23,Arjun Naidu,3,Sales Associate,2021-07-28,19000
+24,Rohan Iyer,3,Sales Associate,2019-10-22,27000
+25,Harsha Reddy,3,Cashier,2020-07-14,23000
+26,Tarun Yadav,3,Cashier,2019-04-09,20000
+27,Tanvi Joshi,3,Inventory Clerk,2025-03-30,24000
+28,Kavya Reddy,4,Store Manager,2020-04-29,74000
+29,Diya Kumar,4,Assistant Manager,2025-01-05,47000
+30,Ramesh Verma,4,Sales Associate,2019-07-19,19000
+31,Deepak Kapoor,4,Sales Associate,2023-08-17,25000
+32,Varun Khan,4,Sales Associate,2020-08-24,30000
+33,Aarav Das,4,Sales Associate,2020-01-23,30000
+34,Ananya Naidu,4,Cashier,2021-02-24,20000
+35,Deepak Bose,4,Cashier,2020-09-09,19000
+36,Rahul Gupta,4,Inventory Clerk,2022-04-23,17000
+37,Arjun Singh,5,Store Manager,2020-08-13,77000
+38,Rohan Joshi,5,Assistant Manager,2023-05-21,44000
+39,Aarav Joshi,5,Sales Associate,2025-06-21,28000
+40,Karthik Kumar,5,Sales Associate,2025-03-12,21000
+41,Kavya Mehta,5,Sales Associate,2021-11-15,19000
+42,Anjali Chowdhury,5,Sales Associate,2025-04-22,19000
+43,Simran Patel,5,Cashier,2021-07-11,23000
+44,Tarun Joshi,5,Cashier,2020-07-17,18000
+45,Diya Singh,5,Inventory Clerk,2025-03-12,21000
+46,Sai Verma,6,Store Manager,2019-05-30,83000
+47,Aisha Joshi,6,Assistant Manager,2021-02-21,48000
+48,Sneha Joshi,6,Sales Associate,2024-04-24,19000
+49,Ramesh Nair,6,Sales Associate,2022-03-21,30000
+50,Simran Reddy,6,Sales Associate,2025-03-24,23000
+51,Neha Yadav,6,Sales Associate,2022-02-04,25000
+52,Aditya Das,6,Cashier,2020-09-13,20000
+53,Deepak Verma,6,Cashier,2020-02-28,19000
+54,Anjali Iyer,6,Inventory Clerk,2021-11-24,23000
+55,Rohan Shah,7,Store Manager,2019-10-10,74000
+56,Anjali Nair,7,Assistant Manager,2019-07-13,44000
+57,Divya Banerjee,7,Sales Associate,2023-11-17,19000
+58,Kavya Khan,7,Sales Associate,2021-04-09,26000
+59,Aarav Sharma,7,Sales Associate,2022-07-14,21000
+60,Vivaan Khan,7,Sales Associate,2022-07-28,19000
+61,Riya Shah,7,Cashier,2024-11-03,22000
+62,Vikram Chowdhury,7,Cashier,2021-06-15,16000
+63,Manoj Gill,7,Inventory Clerk,2025-06-16,24000
+64,Imran Mishra,8,Store Manager,2020-05-28,66000
+65,Vikram Joshi,8,Assistant Manager,2021-04-06,59000
+66,Riya Chowdhury,8,Sales Associate,2024-11-19,23000
+67,Nikhil Chowdhury,8,Sales Associate,2019-11-28,28000
+68,Vivaan Naidu,8,Sales Associate,2024-03-22,28000
+69,Ishaan Khan,8,Sales Associate,2019-06-11,25000
+70,Diya Gill,8,Cashier,2024-04-21,22000
+71,Sai Mishra,8,Cashier,2022-12-28,17000
+72,Riya Iyer,8,Inventory Clerk,2021-09-22,23000
+73,Neha Khan,9,Store Manager,2019-03-02,73000
+74,Meera Menon,9,Assistant Manager,2019-02-06,45000
+75,Aditya Yadav,9,Sales Associate,2024-11-30,25000
+76,Manoj Gupta,9,Sales Associate,2023-06-01,30000
+77,Ananya Singh,9,Sales Associate,2022-05-20,20000
+78,Anjali Banerjee,9,Sales Associate,2023-10-31,22000
+79,Isha Naidu,9,Cashier,2025-03-28,22000
+80,Kavya Patel,9,Cashier,2023-06-13,22000
+81,Suresh Singh,9,Inventory Clerk,2025-02-04,26000
+82,Mohan Banerjee,10,Store Manager,2020-09-29,73000
+83,Rahul Mishra,10,Assistant Manager,2021-09-05,52000
+84,Tarun Patel,10,Sales Associate,2021-03-07,29000
+85,Lakshmi Gupta,10,Sales Associate,2019-11-21,25000
+86,Sneha Rao,10,Sales Associate,2021-07-12,22000
+87,Swati Naidu,10,Sales Associate,2024-03-25,25000
+88,Aditya Kumar,10,Cashier,2022-04-03,17000
+89,Aditya Kumar,10,Cashier,2024-03-17,21000
+90,Rohan Banerjee,10,Inventory Clerk,2023-05-07,25000
+91,Farah Naidu,11,Store Manager,2019-10-06,78000
+92,Karthik Iyer,11,Assistant Manager,2022-02-21,45000
+93,Ishaan Bose,11,Sales Associate,2020-06-14,21000
+94,Rahul Kapoor,11,Sales Associate,2022-07-24,21000
+95,Riya Pillai,11,Sales Associate,2022-01-11,18000
+96,Divya Gupta,11,Sales Associate,2025-05-06,22000
+97,Aisha Kumar,11,Cashier,2024-02-27,24000
+98,Rohan Banerjee,11,Cashier,2025-02-28,18000
+99,Lakshmi Kumar,11,Inventory Clerk,2023-06-17,17000
+100,Sneha Verma,12,Store Manager,2018-07-10,84000
+101,Suresh Verma,12,Assistant Manager,2025-04-07,42000
+102,Tarun Sharma,12,Sales Associate,2019-10-12,18000
+103,Vivaan Mishra,12,Sales Associate,2019-06-25,28000
+104,Rahul Khan,12,Sales Associate,2020-06-20,18000
+105,Vivaan Shah,12,Sales Associate,2019-07-30,30000
+106,Vivaan Kapoor,12,Cashier,2020-03-19,23000
+107,Ishaan Singh,12,Cashier,2020-09-30,23000
+108,Kavya Rao,12,Inventory Clerk,2019-06-08,22000
+109,Varun Reddy,13,Store Manager,2019-02-13,66000
+110,Anjali Bose,13,Assistant Manager,2024-08-24,57000
+111,Varun Mishra,13,Sales Associate,2024-12-07,29000
+112,Arjun Naidu,13,Sales Associate,2023-06-26,19000
+113,Arjun Das,13,Sales Associate,2023-06-30,21000
+114,Manoj Patel,13,Sales Associate,2019-11-25,18000
+115,Sneha Sharma,13,Cashier,2021-10-01,24000
+116,Pooja Reddy,13,Cashier,2019-07-23,20000
+117,Aarav Khan,13,Inventory Clerk,2021-04-24,17000
+118,Aarav Das,14,Store Manager,2018-12-08,77000
+119,Kavya Banerjee,14,Assistant Manager,2023-12-20,44000
+120,Isha Shah,14,Sales Associate,2020-02-08,23000
+121,Manoj Gupta,14,Sales Associate,2021-09-29,18000
+122,Karthik Nair,14,Sales Associate,2023-09-11,25000
+123,Aditya Bose,14,Sales Associate,2020-01-19,30000
+124,Diya Banerjee,14,Cashier,2024-01-15,23000
+125,Vivaan Mehta,14,Cashier,2024-08-05,18000
+126,Latha Mishra,14,Inventory Clerk,2020-11-25,20000
+127,Ramesh Bose,15,Store Manager,2018-05-19,88000
+128,Kavya Singh,15,Assistant Manager,2024-07-05,43000
+129,Ananya Shah,15,Sales Associate,2020-02-17,26000
+130,Tanvi Iyer,15,Sales Associate,2023-02-15,26000
+131,Sai Nair,15,Sales Associate,2025-07-19,27000
+132,Ramesh Iyer,15,Sales Associate,2022-04-11,25000
+133,Vivaan Gill,15,Cashier,2023-07-08,23000
+134,Vikram Mehta,15,Cashier,2021-11-30,24000
+135,Rahul Reddy,15,Inventory Clerk,2023-09-29,23000
+136,Neha Mehta,16,Store Manager,2018-07-17,77000
+137,Imran Naidu,16,Assistant Manager,2024-10-23,46000
+138,Rahul Kapoor,16,Sales Associate,2024-03-14,21000
+139,Riya Chowdhury,16,Sales Associate,2020-01-09,20000
+140,Lakshmi Iyer,16,Sales Associate,2024-02-08,28000
+141,Priya Verma,16,Sales Associate,2021-12-23,21000
+142,Tanvi Verma,16,Cashier,2020-09-12,24000
+143,Priya Kapoor,16,Cashier,2019-04-12,18000
+144,Aarav Bose,16,Inventory Clerk,2020-07-03,21000
+145,Diya Khan,17,Store Manager,2018-11-13,65000
+146,Divya Nair,17,Assistant Manager,2023-07-11,47000
+147,Gurpreet Rao,17,Sales Associate,2024-03-28,29000
+148,Vivaan Gill,17,Sales Associate,2023-02-03,18000
+149,Harsha Reddy,17,Sales Associate,2020-05-06,26000
+150,Gurpreet Kapoor,17,Sales Associate,2025-03-22,25000
+151,Aarav Das,17,Cashier,2020-05-15,21000
+152,Sai Menon,17,Cashier,2025-01-04,16000
+153,Arjun Rao,17,Inventory Clerk,2021-08-04,19000
+154,Vikram Gupta,18,Store Manager,2020-02-26,83000
+155,Suresh Yadav,18,Assistant Manager,2023-11-26,48000
+156,Aisha Bose,18,Sales Associate,2020-07-28,25000
+157,Nikhil Mishra,18,Sales Associate,2019-05-15,28000
+158,Farah Nair,18,Sales Associate,2020-01-27,29000
+159,Latha Verma,18,Sales Associate,2020-03-23,20000
+160,Arjun Singh,18,Cashier,2024-12-05,21000
+161,Nikhil Reddy,18,Cashier,2024-02-11,16000
+162,Vivaan Gupta,18,Inventory Clerk,2020-06-08,20000
+163,Simran Verma,19,Store Manager,2021-04-02,77000
+164,Ramesh Mehta,19,Assistant Manager,2021-04-18,50000
+165,Neha Nair,19,Sales Associate,2024-07-02,22000
+166,Nikhil Mehta,19,Sales Associate,2022-08-06,18000
+167,Rohan Singh,19,Sales Associate,2023-01-22,19000
+168,Ishaan Yadav,19,Sales Associate,2019-08-05,24000
+169,Kavya Yadav,19,Cashier,2024-06-07,17000
+170,Aisha Patel,19,Cashier,2020-05-22,18000
+171,Lakshmi Rao,19,Inventory Clerk,2021-08-22,22000
+172,Rohan Naidu,20,Store Manager,2019-11-25,82000
+173,Suresh Reddy,20,Assistant Manager,2025-03-28,55000
+174,Simran Sharma,20,Sales Associate,2020-03-07,23000
+175,Riya Singh,20,Sales Associate,2020-03-19,24000
+176,Rohan Reddy,20,Sales Associate,2021-03-07,28000
+177,Vivaan Nair,20,Sales Associate,2020-12-25,23000
+178,Aarav Gupta,20,Cashier,2020-03-21,21000
+179,Priya Sharma,20,Cashier,2023-02-15,17000
+180,Karthik Kumar,20,Inventory Clerk,2024-12-18,19000
